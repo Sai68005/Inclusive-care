@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ══════════════════════════════════════════════════════ -->
+    <!-- PERMISSIONS                                            -->
+    <!-- ══════════════════════════════════════════════════════ -->
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- For AlarmManager exact alarm (auto-return from Maps) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <!-- For notification over other apps -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+
+    <!-- Optional hardware -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+    <!--    <receiver android:name=".modules.ReturnNotificationReceiver" android:exported="false" />-->
+    <!--    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />-->
+    <!--    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />-->
+    <!-- ══════════════════════════════════════════════════════ -->
+    <!-- APPLICATION                                            -->
+    <!-- ══════════════════════════════════════════════════════ -->
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="InclusiveCare"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.InclusiveCare"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <!-- ── LAUNCHER ─────────────────────────────────────── -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true"
+            android:label="Login">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ── AUTH ──────────────────────────────────────────── -->
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- ── CORE ──────────────────────────────────────────── -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".dashboard.DashboardActivity"
+            android:exported="false" />
+
+        <!-- ── VISUAL ASSISTANCE ─────────────────────────────── -->
+
+        <!--
+            singleTop: onResume fires when notification brings
+            this Activity back — no duplicate instances created.
+        -->
+        <activity
+            android:name=".modules.VisualActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <!--
+            ReturnNotificationReceiver:
+            Fired by AlarmManager after 10s to show heads-up notification.
+            exported="false" — only our app can trigger it.
+        -->
+        <receiver
+            android:name=".modules.ReturnNotificationReceiver"
+            android:exported="false" />
+
+        <!-- ── OTHER MODULES ─────────────────────────────────── -->
+        <activity
+            android:name=".modules.SpeechActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".modules.HearingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".modules.ObjectDetectionActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".modules.JobPortalActivity"
+            android:exported="false" />
+        <activity android:name=".modules.HomeModeActivity" />
+
+        <!-- ── EMERGENCY ──────────────────────────────────────── -->
+
+
+    </application>
+
+</manifest>

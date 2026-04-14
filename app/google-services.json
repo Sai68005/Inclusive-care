@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "271470695879",
+    "project_id": "inclusivecare-5cc27",
+    "storage_bucket": "inclusivecare-5cc27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271470695879:android:70d621d7e69295118c75e2",
+        "android_client_info": {
+          "package_name": "com.example.dtproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt-2ynpaG0B8bwmueIzSWH28ty5Ecc2ak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271470695879:android:e67e97a2694b25a28c75e2",
+        "android_client_info": {
+          "package_name": "com.example.inclusivecare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt-2ynpaG0B8bwmueIzSWH28ty5Ecc2ak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

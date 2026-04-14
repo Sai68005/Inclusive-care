@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000">
+
+    <!-- Camera Preview -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/cameraPreview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Bottom Panel -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#CC000000"
+        android:padding="16dp">
+
+        <!-- Mode Buttons Row 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button android:id="@+id/btnObjectMode"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="📦 Auto Scan"
+                android:backgroundTint="#3F51B5"
+                android:textColor="#FFF"
+                android:layout_marginEnd="8dp"/>
+
+            <Button android:id="@+id/btnTextMode"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="📝 Read Text"
+                android:backgroundTint="#009688"
+                android:textColor="#FFF"/>
+
+        </LinearLayout>
+
+        <!-- Capture Button Row 2 -->
+        <Button android:id="@+id/btnCapture"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📸 Capture Now"
+            android:backgroundTint="#FF9800"
+            android:textColor="#FFF"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Status -->
+        <TextView android:id="@+id/tvDetectionStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select a mode to start"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Result -->
+        <TextView android:id="@+id/tvDetectionResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Point camera at object or text"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:maxLines="4"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Stop Button -->
+        <Button android:id="@+id/btnStopDetection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⏹ Stop"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFF"/>
+
+    </LinearLayout>
+
+</LinearLayout>

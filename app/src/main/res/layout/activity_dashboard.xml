@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F0F4FF">
+
+    <TextView android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select your assistance module"
+        android:textSize="14sp"
+        android:textColor="#777"
+        android:layout_marginBottom="24dp"/>
+
+    <Button android:id="@+id/btnSpeech"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🗣️ Speech Assistance"
+        android:backgroundTint="#3F51B5"
+        android:textColor="#FFF"
+        android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btnHearing"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="👂 Hearing Assistance"
+        android:backgroundTint="#009688"
+        android:textColor="#FFF"
+        android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btnVisual"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="👁️ Visual Assistance"
+        android:backgroundTint="#FF5722"
+        android:textColor="#FFF"
+        android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btnJobs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💼 Job Portal"
+        android:backgroundTint="#795548"
+        android:textColor="#FFF"
+        android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btnEmergency"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🚨 Emergency Help"
+        android:backgroundTint="#F44336"
+        android:textColor="#FFF"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- ✅ Logout Button -->
+    <Button android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🚪 Logout"
+        android:backgroundTint="#9E9E9E"
+        android:textColor="#FFF"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
